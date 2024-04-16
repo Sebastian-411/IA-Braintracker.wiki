@@ -4,7 +4,7 @@ Based on the ideas presented by Tristan Harris, we present the discussion we had
 
 # Who is Tristan Harris? 
 
-:shipit: Tristan Harris is a prominent figure in the field of ethics and responsibility in technology, most notably as co-founder of the [Center for Humane Technology](https://www.humanetech.com/). This organization represents a movement that seeks to reshape the way technology is developed and used, with a central focus on improving human well-being. 
+Tristan Harris is a prominent figure in the field of ethics and responsibility in technology, most notably as co-founder of the [Center for Humane Technology](https://www.humanetech.com/). This organization represents a movement that seeks to reshape the way technology is developed and used, with a central focus on improving human well-being. :shipit: 
 
 > [!WARNING]
 > Harris urges caution, advocating for stricter safety measures in AI development. He compares the situation to the Manhattan Project, where immense power demanded meticulous safety precautions.
@@ -16,7 +16,7 @@ Harris, through his work at the center, advocates the integration of **human wis
 
 # What was new to us from that research? 
 
-:exploding_head: Some key ideas we discussed were:
+Some key ideas we discussed were: :exploding_head: 
 
 ## The downsides of AI
 Artificial intelligence (AI) presents significant challenges that must be addressed to ensure ethical and responsible use. One of the most prominent problems is **algorithmic biases**, which can arise due to biased data or implicit assumptions in the algorithms used to make decisions. These biases can perpetuate discrimination and unfairness, such as in recruitment systems or in automated criminal justice, where they can lead to unfair or discriminatory decisions. 
@@ -38,7 +38,7 @@ Mobile-based childhood describes a reality where mobile devices, such as smartph
 
 # What does it make us think about technological development?
 
-:mechanical_arm: We think that these challenges and concerns could be multilevel discussions: 
+We think that these challenges and concerns could be multilevel discussions: :mechanical_arm: 
 
 1. Regulations to mitigate algorithmic biases and protect the privacy of individuals. This could include the creation of ethical standards and guidelines for AI development and use, as well as oversight and enforcement by regulatory bodies.
 

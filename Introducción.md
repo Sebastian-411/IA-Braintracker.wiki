@@ -1,10 +1,8 @@
-Bienvenido a Braintracker, una innovadora aplicación web diseñada para ayudar en la detección precoz y gestión de tumores cerebrales.
-Braintracker aprovecha el poder del machine learning y Gemini para proporcionar a los usuarios una evaluación integral de la salud basada en sus imágenes de resonancia magnética (IRM) cerebral y documento de historia clínica.
-Funciona de la siguiente manera:
-* **Carga**: Los usuarios pueden cargar sus imágenes de resonancia magnética cerebral y documentos de historial clínico en formato PDF. 
-* **Análisis**: Una vez cargadas, Braintracker utiliza algoritmos de **ML** para analizar las imágenes de resonancia magnética en busca de posibles signos de un tumor. Simultáneamente, extrae y procesa la información relevante del documento del historial clínico.
-* **Diagnóstico**: Al integrar los datos del análisis de la resonancia magnética y del historial clínico, Braintracker proporciona un informe completo que indica si hay o no un tumor.
-* **Recomendaciones**: Basándose en la predicción y en la información extraída del documento del historial clínico, Braintracker también proporciona recomendaciones de salud personalizadas (Por ejemplo cambios en el estilo de vida).
-Tenga en cuenta que, aunque Braintracker se esfuerza por ofrecer resultados precisos, no sustituye al asesoramiento médico profesional. Consulte siempre a un profesional de la salud si tiene algún problema de salud.
+Welcome to Braintracker, an innovative web application designed to assist in the early detection and management of brain tumors. Braintracker leverages the power of machine learning and Gemini to provide users with a comprehensive health assessment based on their brain magnetic resonance imaging (MRI) and medical history document. It works as follows:
+
+* Upload: Users can upload their brain MRI images and medical history documents in PDF format.
+* Analysis: Once uploaded, Braintracker uses ML algorithms to analyze the MRI images for possible signs of a tumor. Simultaneously, it extracts and processes the relevant information from the clinical history document.
+* Diagnosis: By integrating the data from the MRI and clinical history analysis, Braintracker provides a comprehensive report indicating whether or not a tumor is present.
+* Recommendations: Based on the prediction and information extracted from the clinical history document, Braintracker also provides personalized health recommendations (e.g. lifestyle changes). Please note that while Braintracker strives to provide accurate results, it is not a substitute for professional medical advice. Always consult a health professional if you have any health problems.
 <br/><br/>
 ![app](https://github.com/Sebastian-411/ia-project/assets/83098530/73388d90-0ff4-4b57-ad4d-d2619b05a94e)

@@ -4,10 +4,10 @@ Welcome to Braintracker, an innovative web application designed to assist in the
 
 It works as follows:
 
-* Upload: Users can upload their brain MRI images and medical history documents in PDF format.
-* Analysis: Once uploaded, Braintracker uses ML algorithms to analyze the MRI images for possible signs of a tumor. Simultaneously, it extracts and processes the relevant information from the clinical history document.
-* Diagnosis: By integrating the data from the MRI and clinical history analysis, Braintracker provides a comprehensive report indicating whether or not a tumor is present.
-* Recommendations: Based on the prediction and information extracted from the clinical history document, Braintracker also provides personalized health recommendations (e.g. lifestyle changes). Please note that while Braintracker strives to provide accurate results, it is not a substitute for professional medical advice. Always consult a health professional if you have any health problems.
+* **Upload**: Users can upload their brain MRI images and medical history documents in PDF format.
+* **Analysis**: Once uploaded, Braintracker uses ML algorithms to analyze the MRI images for possible signs of a tumor. Simultaneously, it extracts and processes the relevant information from the clinical history document.
+* **Diagnosis**: By integrating the data from the MRI and clinical history analysis, Braintracker provides a comprehensive report indicating whether or not a tumor is present.
+* **Recommendations**: Based on the prediction and information extracted from the clinical history document, Braintracker also provides personalized health recommendations (e.g. lifestyle changes). Please note that while Braintracker strives to provide accurate results, it is not a substitute for professional medical advice. Always consult a health professional if you have any health problems.
 <br/><br/>
 
 Do you know more about Braintracker? Check this [link](https://www.canva.com/design/DAGEgjCJWU0/vfAuwHCNW6zpoj3AIOAysQ/view?utm_content=DAGEgjCJWU0&utm_campaign=designshare)

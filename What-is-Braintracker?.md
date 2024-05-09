@@ -1,5 +1,9 @@
 Welcome to Braintracker, an innovative web application designed to assist in the early detection and management of brain tumors. Braintracker leverages the power of machine learning and Gemini to provide users with a comprehensive health assessment based on their brain magnetic resonance imaging (MRI) and medical history document.
 
+## Why
+
+Braintracker is a useful tool in healthcare, especially in areas with limited resources. It could democratize access to preliminary diagnostic tools and potentially aid in the early detection of brain tumors, leading to timely treatment and improved patient outcomes.
+
 ## How it works?
 
 It works as follows:
